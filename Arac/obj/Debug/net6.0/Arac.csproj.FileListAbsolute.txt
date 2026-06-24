@@ -1,0 +1,15 @@
+C:\Users\selim\Desktop\arac\Arac\Arac\bin\Debug\net6.0\Arac.exe
+C:\Users\selim\Desktop\arac\Arac\Arac\bin\Debug\net6.0\Arac.deps.json
+C:\Users\selim\Desktop\arac\Arac\Arac\bin\Debug\net6.0\Arac.runtimeconfig.json
+C:\Users\selim\Desktop\arac\Arac\Arac\bin\Debug\net6.0\Arac.dll
+C:\Users\selim\Desktop\arac\Arac\Arac\bin\Debug\net6.0\Arac.pdb
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.csproj.AssemblyReference.cache
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.AssemblyInfoInputs.cache
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.AssemblyInfo.cs
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.csproj.CoreCompileInputs.cache
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.dll
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\refint\Arac.dll
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.pdb
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\Arac.genruntimeconfig.cache
+C:\Users\selim\Desktop\arac\Arac\Arac\obj\Debug\net6.0\ref\Arac.dll
